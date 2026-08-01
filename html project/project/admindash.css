@@ -1,0 +1,1231 @@
+/* ==========================================
+   StreetFoodHub - Admin Dashboard CSS
+   Part 1
+========================================== */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+
+body{
+
+    background:#f5f6fa;
+
+    color:#222;
+
+}
+
+
+
+
+
+/* ==========================
+        SIDEBAR
+========================== */
+
+
+.sidebar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:260px;
+
+    height:100vh;
+
+    background:
+
+    linear-gradient(
+
+    180deg,
+
+    #111827,
+
+    #1f2937
+
+    );
+
+    color:white;
+
+    padding:30px 20px;
+
+    z-index:1000;
+
+}
+
+
+
+.sidebar h2{
+
+    text-align:center;
+
+    color:#ff9800;
+
+    font-size:26px;
+
+    margin-bottom:40px;
+
+}
+
+
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+
+
+.sidebar ul li{
+
+    padding:18px 15px;
+
+    margin-bottom:10px;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    font-size:16px;
+
+}
+
+
+
+.sidebar ul li i{
+
+    font-size:20px;
+
+}
+
+
+
+.sidebar ul li:hover{
+
+    background:#ff5722;
+
+    transform:translateX(8px);
+
+}
+
+
+
+
+
+/* ==========================
+        MAIN CONTAINER
+========================== */
+
+
+.admin-container{
+
+    margin-left:260px;
+
+    padding:30px;
+
+}
+
+
+
+
+
+/* ==========================
+        HEADER
+========================== */
+
+
+.admin-header{
+
+    background:white;
+
+    padding:25px 30px;
+
+    border-radius:25px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.08);
+
+}
+
+
+
+.admin-header h1{
+
+    font-size:32px;
+
+}
+
+
+
+.admin-profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+
+
+.admin-profile img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+
+
+.admin-profile p{
+
+    color:#777;
+
+}
+
+
+
+
+
+/* ==========================
+        STATISTICS
+========================== */
+
+
+.stats{
+
+    margin-top:35px;
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+
+
+
+
+.stat-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.stat-card i{
+
+    font-size:40px;
+
+    color:#ff5722;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.stat-card h2{
+
+    font-size:32px;
+
+}
+
+
+
+.stat-card p{
+
+    color:#777;
+
+    margin-top:8px;
+
+}
+/* ==========================================
+   StreetFoodHub - Admin Dashboard CSS
+   Part 2
+========================================== */
+
+
+/* ==========================
+        ADMIN SECTION
+========================== */
+
+
+.admin-section{
+
+    background:white;
+
+    margin-top:35px;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.08);
+
+}
+
+
+
+.admin-section h2{
+
+    font-size:28px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+/* ==========================
+        FOOD FORM
+========================== */
+
+
+.food-form{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(4,1fr);
+
+    gap:15px;
+
+}
+
+
+
+.food-form input{
+
+    padding:15px;
+
+    border-radius:15px;
+
+    border:1px solid #ddd;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+
+
+.food-form input:focus{
+
+    border-color:#ff5722;
+
+}
+
+
+
+
+
+.food-form button{
+
+    border:none;
+
+    border-radius:15px;
+
+    background:
+
+    linear-gradient(
+
+    90deg,
+
+    #ff5722,
+
+    #ff9800
+
+    );
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.food-form button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 10px 25px rgba(255,87,34,.3);
+
+}
+
+
+
+
+
+/* ==========================
+        FOOD LIST
+========================== */
+
+
+.food-list{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(260px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+.food-card{
+
+    background:#fafafa;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+    0 8px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.food-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.food-card img{
+
+    width:100%;
+
+    height:170px;
+
+    object-fit:cover;
+
+}
+
+
+
+.food-card-content{
+
+    padding:20px;
+
+}
+
+
+
+.food-card h3{
+
+    font-size:22px;
+
+    margin-bottom:8px;
+
+}
+
+
+
+.food-price{
+
+    color:#ff5722;
+
+    font-size:20px;
+
+    font-weight:700;
+
+}
+
+
+
+.food-actions{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:15px;
+
+}
+
+
+
+.food-actions button{
+
+    flex:1;
+
+    padding:10px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+
+
+.edit-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+
+
+.delete-btn{
+
+    background:#ef4444;
+
+    color:white;
+
+}
+
+
+
+
+
+
+
+/* ==========================
+        ORDER MANAGEMENT
+========================== */
+
+
+#orderManagement{
+
+    display:grid;
+
+    gap:20px;
+
+}
+
+
+
+.admin-order-card{
+
+    background:#fafafa;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+
+
+.admin-order-card h3{
+
+    font-size:20px;
+
+}
+
+
+
+.admin-order-card p{
+
+    color:#666;
+
+}
+
+
+
+.status-select{
+
+    padding:12px 18px;
+
+    border-radius:12px;
+
+    border:1px solid #ddd;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+/* ==========================
+        SALES ANALYTICS
+========================== */
+
+
+.chart-box{
+
+    height:300px;
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    #fff7ed,
+
+    #ffffff
+
+    );
+
+    border-radius:25px;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    justify-content:center;
+
+    gap:35px;
+
+    padding:30px;
+
+}
+
+
+
+.bar{
+
+    width:45px;
+
+    background:
+
+    linear-gradient(
+
+    180deg,
+
+    #ff9800,
+
+    #ff5722
+
+    );
+
+    border-radius:15px 15px 0 0;
+
+    transition:.5s;
+
+}
+
+
+
+.bar:hover{
+
+    transform:scaleY(1.1);
+
+}
+
+
+
+
+
+
+
+/* ==========================
+        TABLET RESPONSIVE
+========================== */
+
+
+@media(max-width:1100px){
+
+
+.stats{
+
+    grid-template-columns:
+
+    repeat(2,1fr);
+
+}
+
+
+
+.food-form{
+
+    grid-template-columns:
+
+    repeat(2,1fr);
+
+}
+
+
+}
+/* ==========================================
+   StreetFoodHub - Admin Dashboard CSS
+   Part 3 Final
+========================================== */
+
+
+/* ==========================
+      PREMIUM ANIMATIONS
+========================== */
+
+
+.admin-section,
+.stat-card,
+.admin-header{
+
+    animation:
+    fadeUp .8s ease;
+
+}
+
+
+
+@keyframes fadeUp{
+
+
+from{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+
+/* ==========================
+      CARD GLOW EFFECT
+========================== */
+
+
+.stat-card,
+.admin-section{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+.stat-card::before,
+.admin-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+
+    120deg,
+
+    transparent,
+
+    rgba(255,87,34,.12),
+
+    transparent
+
+    );
+
+    transition:.6s;
+
+}
+
+
+
+.stat-card:hover::before,
+.admin-section:hover::before{
+
+    left:100%;
+
+}
+
+
+
+
+
+/* ==========================
+      LOGOUT STYLE
+========================== */
+
+
+#adminLogout{
+
+    margin-top:40px;
+
+    background:
+
+    rgba(255,87,34,.15);
+
+}
+
+
+
+#adminLogout:hover{
+
+    background:#ef4444;
+
+}
+
+
+
+
+
+
+
+/* ==========================
+      MOBILE SIDEBAR
+========================== */
+
+
+@media(max-width:900px){
+
+
+
+.sidebar{
+
+    width:80px;
+
+    padding:25px 10px;
+
+}
+
+
+
+.sidebar h2{
+
+    font-size:0;
+
+}
+
+
+
+.sidebar h2::first-letter{
+
+    font-size:28px;
+
+}
+
+
+
+.sidebar ul li{
+
+    justify-content:center;
+
+}
+
+
+
+.sidebar ul li i{
+
+    font-size:22px;
+
+}
+
+
+
+.sidebar ul li{
+
+    font-size:0;
+
+}
+
+
+
+.admin-container{
+
+    margin-left:80px;
+
+    padding:20px;
+
+}
+
+
+
+.admin-header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    text-align:center;
+
+}
+
+
+
+.stats{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.food-form{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.admin-order-card{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+}
+
+
+
+.chart-box{
+
+    height:220px;
+
+    gap:15px;
+
+}
+
+
+
+.bar{
+
+    width:25px;
+
+}
+
+
+
+}
+
+
+
+
+
+/* ==========================
+      SMALL MOBILE
+========================== */
+
+
+@media(max-width:500px){
+
+
+
+.sidebar{
+
+    position:relative;
+
+    width:100%;
+
+    height:auto;
+
+}
+
+
+
+.sidebar ul{
+
+    display:flex;
+
+    justify-content:space-around;
+
+}
+
+
+
+.sidebar ul li{
+
+    margin:0;
+
+}
+
+
+
+.admin-container{
+
+    margin-left:0;
+
+}
+
+
+
+.admin-header h1{
+
+    font-size:24px;
+
+}
+
+
+
+.admin-profile img{
+
+    width:50px;
+
+    height:50px;
+
+}
+
+
+
+.admin-section{
+
+    padding:20px;
+
+}
+
+
+
+.admin-section h2{
+
+    font-size:22px;
+
+}
+
+
+
+.food-card img{
+
+    height:140px;
+
+}
+
+
+
+.chart-box{
+
+    padding:15px;
+
+}
+
+
+
+}
+
+
+
+/* ==========================
+      DARK MODE SUPPORT
+========================== */
+
+
+.dark-mode{
+
+    background:#111827;
+
+    color:white;
+
+}
+
+
+
+.dark-mode .admin-section,
+.dark-mode .admin-header,
+.dark-mode .stat-card{
+
+    background:#1f2937;
+
+    color:white;
+
+}
+
+
+
+.dark-mode input{
+
+    background:#374151;
+
+    color:white;
+
+}
+
+
+
+.dark-mode .food-card,
+.dark-mode .admin-order-card{
+
+    background:#374151;
+
+    color:white;
+
+}
+
+
+
+
+
+
+/* ==========================
+      SMOOTH SCROLL
+========================== */
+
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+
+
+
+/* ==========================
+      FINAL POLISH
+========================== */
+
+
+button{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+button:hover{
+
+    filter:brightness(1.05);
+
+}
+
+
+
+img{
+
+    user-select:none;
+
+}
+
+
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff5722;
+
+    border-radius:20px;
+
+}

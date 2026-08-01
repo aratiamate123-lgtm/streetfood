@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Restaurant Details | StreetFoodHub
+</title>
+
+
+<!-- Font Awesome Icons -->
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+<!-- CSS -->
+
+<link rel="stylesheet" href="css/details.css">
+
+
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+
+<div class="logo">
+
+🍔 StreetFoodHub
+
+</div>
+
+
+
+<nav>
+
+<a href="index.html">
+Home
+</a>
+
+
+<a href="restaurants.html">
+Restaurants
+</a>
+
+
+<a href="cart.html">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+Cart
+
+<span id="cartCount">
+0
+</span>
+
+</a>
+
+
+<a href="account-dashboard.html">
+
+<i class="fa-solid fa-user"></i>
+
+Account
+
+</a>
+
+
+</nav>
+
+
+</header>
+
+
+
+
+
+<!-- RESTAURANT HERO -->
+
+<section class="restaurant-banner">
+
+
+<img id="restaurantImage"
+src="images/restaurant.jpg"
+alt="Restaurant">
+
+
+<div class="restaurant-info">
+
+
+<h1 id="restaurantName">
+
+Loading Restaurant...
+
+</h1>
+
+
+
+<p id="restaurantDescription">
+
+Delicious food delivered to your doorstep
+
+</p>
+
+
+
+<div class="rating">
+
+⭐ <span id="restaurantRating">
+4.5
+</span>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- MENU SECTION -->
+
+<section class="menu-section">
+
+
+<h2>
+
+Popular Menu 🍽️
+
+</h2>
+
+
+
+<div class="category-buttons">
+
+
+<button onclick="filterMenu('all')">
+
+All
+
+</button>
+
+
+<button onclick="filterMenu('pizza')">
+
+Pizza
+
+</button>
+
+
+<button onclick="filterMenu('burger')">
+
+Burger
+
+</button>
+
+
+<button onclick="filterMenu('dessert')">
+
+Dessert
+
+</button>
+
+
+<button onclick="filterMenu('drink')">
+
+Drinks
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div id="foodContainer"
+class="food-container">
+
+
+<!-- Dynamic Food Cards -->
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- CART POPUP -->
+
+
+<div id="cartPopup"
+class="cart-popup">
+
+
+<i class="fa-solid fa-check"></i>
+
+
+<p>
+
+Item added to cart
+
+</p>
+
+
+<button onclick="goCart()">
+
+View Cart
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- CUSTOMER REVIEW -->
+
+<section class="review-section">
+
+
+<h2>
+
+Customer Reviews ⭐
+
+</h2>
+
+
+
+<div id="reviewContainer">
+
+
+<div class="review-card">
+
+<h3>
+Rahul
+</h3>
+
+<p>
+Amazing food and fast delivery.
+</p>
+
+⭐⭐⭐⭐⭐
+
+</div>
+
+
+
+<div class="review-card">
+
+<h3>
+Ananya
+</h3>
+
+<p>
+Loved the taste and quality.
+</p>
+
+⭐⭐⭐⭐
+
+</div>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+
+<h3>
+StreetFoodHub
+</h3>
+
+
+<p>
+
+Fresh food | Fast delivery | Happy customers
+
+</p>
+
+
+
+</footer>
+
+
+
+
+
+
+
+<!-- JAVASCRIPT -->
+
+<script src="js/details.js"></script>
+
+
+</body>
+
+</html>

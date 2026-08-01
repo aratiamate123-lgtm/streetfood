@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+
+<meta charset="UTF-8">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+StreetFoodHub | My Account
+</title>
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+
+<link rel="stylesheet"
+href="css/account-dashboard.css">
+
+
+</head>
+
+
+
+<body>
+
+
+<!-- HEADER -->
+
+
+<header class="header">
+
+
+<div class="logo">
+
+🍔 StreetFoodHub
+
+</div>
+
+
+<nav>
+
+<a href="restaurants.html">
+Home
+</a>
+
+
+<a href="cart.html">
+Cart
+</a>
+
+
+<a href="order-tracking.html">
+Orders
+</a>
+
+
+</nav>
+
+
+</header>
+
+
+
+
+
+<!-- PROFILE HERO -->
+
+
+<section class="profile-banner">
+
+
+<div class="profile-card">
+
+
+<img src="https://randomuser.me/api/portraits/women/44.jpg"
+class="profile-img">
+
+
+
+<h1 id="userName">
+
+Arati Amate
+
+</h1>
+
+
+
+<p id="userEmail">
+
+arati@example.com
+
+</p>
+
+
+
+<button id="editProfile">
+
+<i class="fa-solid fa-pen"></i>
+
+Edit Profile
+
+</button>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- DASHBOARD -->
+
+
+<section class="dashboard">
+
+
+<div class="menu-card">
+
+
+<i class="fa-solid fa-box"></i>
+
+<h3>
+My Orders
+</h3>
+
+
+<p>
+Track previous orders
+</p>
+
+
+</div>
+
+
+
+
+<div class="menu-card">
+
+
+<i class="fa-solid fa-heart"></i>
+
+
+<h3>
+Favourite
+</h3>
+
+
+<p>
+Saved restaurants
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="menu-card">
+
+
+<i class="fa-solid fa-location-dot"></i>
+
+
+<h3>
+Addresses
+</h3>
+
+
+<p>
+Manage delivery address
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="menu-card">
+
+
+<i class="fa-solid fa-wallet"></i>
+
+
+<h3>
+Wallet
+</h3>
+
+
+<p>
+₹500 Balance
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- ORDER HISTORY -->
+
+
+<section class="section">
+
+
+<h2>
+
+Recent Orders 🍔
+
+</h2>
+
+
+
+<div id="orderList"
+class="order-list">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- FAVORITES -->
+
+
+<section class="section">
+
+
+<h2>
+
+Favourite Restaurants ❤️
+
+</h2>
+
+
+
+<div class="restaurant-favourites">
+
+
+
+<div class="fav-card">
+
+
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+
+
+<h3>
+Spice Street
+</h3>
+
+
+<span>
+⭐ 4.8
+</span>
+
+
+</div>
+
+
+
+<div class="fav-card">
+
+
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+
+
+<h3>
+Food Junction
+</h3>
+
+
+<span>
+⭐ 4.6
+</span>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- SAVED ADDRESS -->
+
+
+<section class="section">
+
+
+<h2>
+
+Saved Addresses 📍
+
+</h2>
+
+
+<div class="address-box">
+
+
+<i class="fa-solid fa-house"></i>
+
+
+<p>
+
+Home Address<br>
+
+Bengaluru, Karnataka
+
+</p>
+
+
+<button>
+
+Edit
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- REVIEW SECTION -->
+
+
+<section class="section">
+
+
+<h2>
+
+My Reviews ⭐
+
+</h2>
+
+
+<div id="reviewList">
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- LOGOUT -->
+
+
+<button id="logoutBtn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+
+
+
+
+
+
+<footer>
+
+
+<p>
+
+© 2026 StreetFoodHub | Food Delivery Platform
+
+</p>
+
+
+</footer>
+
+
+
+
+<script src="js/account-dashboard.js"></script>
+
+
+</body>
+
+</html>

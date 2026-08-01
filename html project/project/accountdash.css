@@ -1,0 +1,1398 @@
+/* ==========================================
+   StreetFoodHub - Account Dashboard CSS
+   Part 1
+========================================== */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+
+body{
+
+    background:#f8f9fc;
+
+    color:#222;
+
+}
+
+
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+
+
+
+/* ==========================
+          HEADER
+========================== */
+
+
+.header{
+
+    width:100%;
+
+    height:80px;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 70px;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.08);
+
+}
+
+
+
+.logo{
+
+    font-size:30px;
+
+    font-weight:800;
+
+    color:#ff5722;
+
+}
+
+
+
+.header nav{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+
+
+.header nav a{
+
+    text-decoration:none;
+
+    color:#333;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+
+
+.header nav a:hover{
+
+    color:#ff5722;
+
+}
+
+
+
+
+
+/* ==========================
+       PROFILE BANNER
+========================== */
+
+
+.profile-banner{
+
+    min-height:380px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    #ff5722,
+
+    #ff9800
+
+    );
+
+    padding:50px 20px;
+
+}
+
+
+
+
+
+.profile-card{
+
+    width:420px;
+
+    background:white;
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:30px;
+
+    box-shadow:
+
+    0 20px 50px rgba(0,0,0,.2);
+
+    animation:
+
+    profileShow .8s ease;
+
+}
+
+
+
+@keyframes profileShow{
+
+
+from{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+}
+
+
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+
+.profile-img{
+
+    width:130px;
+
+    height:130px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:
+
+    6px solid #ff5722;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.profile-card h1{
+
+    font-size:32px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.profile-card p{
+
+    color:#777;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+#editProfile{
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#ff5722;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+#editProfile:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 10px 25px rgba(255,87,34,.3);
+
+}
+
+
+
+
+
+/* ==========================
+       DASHBOARD CARDS
+========================== */
+
+
+.dashboard{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:60px auto;
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(240px,1fr));
+
+    gap:30px;
+
+}
+
+
+
+
+
+.menu-card{
+
+    background:white;
+
+    padding:35px 25px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:
+
+    0 12px 30px rgba(0,0,0,.08);
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+
+
+.menu-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.menu-card i{
+
+    font-size:45px;
+
+    color:#ff5722;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.menu-card h3{
+
+    font-size:22px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.menu-card p{
+
+    color:#777;
+
+}
+/* ==========================================
+   StreetFoodHub - Account Dashboard CSS
+   Part 2
+========================================== */
+
+
+/* ==========================
+        COMMON SECTION
+========================== */
+
+
+.section{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:60px auto;
+
+}
+
+
+
+.section h2{
+
+    font-size:32px;
+
+    margin-bottom:30px;
+
+    color:#222;
+
+}
+
+
+
+
+
+/* ==========================
+        ORDER HISTORY
+========================== */
+
+
+.order-list{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+.order-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:22px;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.order-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.order-card h3{
+
+    font-size:22px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.order-card p{
+
+    color:#666;
+
+    margin:8px 0;
+
+}
+
+
+
+.order-status{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:8px 18px;
+
+    border-radius:20px;
+
+    background:#dcfce7;
+
+    color:#16a34a;
+
+    font-weight:600;
+
+}
+
+
+
+
+
+/* ==========================
+        FAVORITE RESTAURANTS
+========================== */
+
+
+.restaurant-favourites{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+.fav-card{
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+    0 12px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.fav-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.fav-card img{
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:cover;
+
+}
+
+
+
+.fav-card h3{
+
+    padding:18px 20px 8px;
+
+    font-size:22px;
+
+}
+
+
+
+.fav-card span{
+
+    display:block;
+
+    padding:0 20px 20px;
+
+    color:#ff9800;
+
+    font-weight:700;
+
+}
+
+
+
+
+
+/* ==========================
+        ADDRESS SECTION
+========================== */
+
+
+.address-box{
+
+    background:white;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+    padding:25px;
+
+    border-radius:22px;
+
+    box-shadow:
+
+    0 12px 30px rgba(0,0,0,.08);
+
+}
+
+
+
+.address-box i{
+
+    font-size:35px;
+
+    color:#ff5722;
+
+}
+
+
+
+.address-box p{
+
+    flex:1;
+
+    color:#555;
+
+    line-height:28px;
+
+}
+
+
+
+.address-box button{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#ff5722;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+
+
+
+
+/* ==========================
+        WALLET CARD
+========================== */
+
+
+.wallet-card{
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    #111827,
+
+    #374151
+
+    );
+
+    color:white;
+
+    padding:35px;
+
+    border-radius:25px;
+
+}
+
+
+
+.wallet-card h3{
+
+    font-size:25px;
+
+}
+
+
+
+.wallet-card span{
+
+    display:block;
+
+    font-size:40px;
+
+    font-weight:800;
+
+    margin-top:15px;
+
+    color:#ff9800;
+
+}
+
+
+
+
+
+/* ==========================
+        REVIEW SECTION
+========================== */
+
+
+#reviewList{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+.review-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:22px;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+.review-card .stars{
+
+    color:#ffc107;
+
+    font-size:22px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.review-card p{
+
+    color:#666;
+
+    line-height:25px;
+
+}
+
+
+
+
+
+/* ==========================
+        LOGOUT BUTTON
+========================== */
+
+
+#logoutBtn{
+
+    display:block;
+
+    margin:50px auto;
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:
+
+    linear-gradient(
+
+    90deg,
+
+    #ef4444,
+
+    #dc2626
+
+    );
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+#logoutBtn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 15px 30px rgba(239,68,68,.3);
+
+}
+
+
+
+
+
+/* ==========================
+        FOOTER
+========================== */
+
+
+footer{
+
+    background:#111827;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+
+
+footer p{
+
+    color:#d1d5db;
+
+}
+/* ==========================================
+   StreetFoodHub - Account Dashboard CSS
+   Part 3 Final
+========================================== */
+
+
+/* ==========================
+      PREMIUM HOVER EFFECTS
+========================== */
+
+
+.menu-card,
+.order-card,
+.fav-card,
+.address-box,
+.review-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+.menu-card::before,
+.order-card::before,
+.fav-card::before,
+.address-box::before,
+.review-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    top:0;
+
+    left:-100%;
+
+    background:
+
+    linear-gradient(
+
+    120deg,
+
+    transparent,
+
+    rgba(255,87,34,.12),
+
+    transparent
+
+    );
+
+    transition:.6s;
+
+}
+
+
+
+.menu-card:hover::before,
+.order-card:hover::before,
+.fav-card:hover::before,
+.address-box:hover::before,
+.review-card:hover::before{
+
+    left:100%;
+
+}
+
+
+
+
+
+/* ==========================
+      PROFILE GLOW EFFECT
+========================== */
+
+
+.profile-card{
+
+    position:relative;
+
+}
+
+
+
+.profile-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-5px;
+
+    border-radius:35px;
+
+    background:
+
+    linear-gradient(
+
+    45deg,
+
+    #ff5722,
+
+    #ff9800,
+
+    #ffd54f
+
+    );
+
+    z-index:-1;
+
+    filter:blur(20px);
+
+    opacity:.35;
+
+}
+
+
+
+
+
+/* ==========================
+      FLOATING ANIMATION
+========================== */
+
+
+.menu-card i,
+.fav-card span{
+
+    animation:
+
+    floatIcon 3s ease-in-out infinite;
+
+}
+
+
+
+@keyframes floatIcon{
+
+
+0%{
+
+    transform:translateY(0);
+
+}
+
+
+
+50%{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+100%{
+
+    transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+
+/* ==========================
+      BUTTON ANIMATION
+========================== */
+
+
+button{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+button::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:0;
+
+    background:
+
+    rgba(255,255,255,.4);
+
+    border-radius:50%;
+
+    transform:translate(-50%,-50%);
+
+    transition:.5s;
+
+}
+
+
+
+button:hover::after{
+
+    width:250px;
+
+    height:250px;
+
+}
+
+
+
+
+
+/* ==========================
+      SCROLL ANIMATION
+========================== */
+
+
+.section{
+
+    animation:
+
+    fadeSection .8s ease;
+
+}
+
+
+
+@keyframes fadeSection{
+
+
+from{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+}
+
+
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+
+/* ==========================
+      PROFILE RESPONSIVE
+========================== */
+
+
+@media(max-width:1000px){
+
+
+.header{
+
+    padding:0 30px;
+
+}
+
+
+
+.dashboard{
+
+    width:94%;
+
+}
+
+
+
+.section{
+
+    width:94%;
+
+}
+
+
+}
+
+
+
+
+
+/* ==========================
+      TABLET VIEW
+========================== */
+
+
+@media(max-width:768px){
+
+
+
+.header{
+
+    height:auto;
+
+    padding:20px;
+
+}
+
+
+
+.logo{
+
+    font-size:24px;
+
+}
+
+
+
+.header nav{
+
+    display:none;
+
+}
+
+
+
+.profile-banner{
+
+    padding:40px 15px;
+
+}
+
+
+
+.profile-card{
+
+    width:100%;
+
+    max-width:380px;
+
+}
+
+
+
+.profile-card h1{
+
+    font-size:26px;
+
+}
+
+
+
+.dashboard{
+
+    grid-template-columns:
+
+    repeat(2,1fr);
+
+}
+
+
+
+.section h2{
+
+    font-size:26px;
+
+}
+
+
+
+.address-box{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+
+
+.address-box button{
+
+    width:100%;
+
+}
+
+
+
+}
+
+
+
+
+
+/* ==========================
+      MOBILE VIEW
+========================== */
+
+
+@media(max-width:500px){
+
+
+
+.dashboard{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.profile-img{
+
+    width:110px;
+
+    height:110px;
+
+}
+
+
+
+.profile-card{
+
+    padding:30px 20px;
+
+}
+
+
+
+.menu-card{
+
+    padding:25px 15px;
+
+}
+
+
+
+.menu-card i{
+
+    font-size:35px;
+
+}
+
+
+
+.order-list,
+.restaurant-favourites,
+#reviewList{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.section{
+
+    margin:40px auto;
+
+}
+
+
+
+.section h2{
+
+    font-size:23px;
+
+}
+
+
+
+.fav-card img{
+
+    height:160px;
+
+}
+
+
+
+#logoutBtn{
+
+    width:85%;
+
+}
+
+
+
+footer{
+
+    font-size:14px;
+
+}
+
+
+}
+
+
+
+
+
+/* ==========================
+      EXTRA SMALL DEVICES
+========================== */
+
+
+@media(max-width:350px){
+
+
+.logo{
+
+    font-size:20px;
+
+}
+
+
+
+.profile-card h1{
+
+    font-size:22px;
+
+}
+
+
+
+#editProfile{
+
+    width:100%;
+
+}
+
+
+
+}
+
+

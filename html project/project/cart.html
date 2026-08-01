@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>StreetFoodHub | My Cart</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link rel="stylesheet"
+href="css/cart.css">
+
+</head>
+
+<body>
+
+<!-- ==========================
+HEADER
+========================== -->
+
+<header class="header">
+
+<div class="logo">
+
+🍔 StreetFoodHub
+
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="restaurants.html">
+
+Restaurants
+
+</a>
+
+<a href="wishlist.html">
+
+❤️ Wishlist
+
+</a>
+
+<a href="account.html">
+
+👤 Account
+
+</a>
+
+</nav>
+
+</header>
+
+<!-- ==========================
+PAGE TITLE
+========================== -->
+
+<section class="cart-banner">
+
+<h1>
+
+🛒 My Shopping Cart
+
+</h1>
+
+<p>
+
+Fresh Food • Fast Delivery • Secure Checkout
+
+</p>
+
+</section>
+
+<!-- ==========================
+CART CONTAINER
+========================== -->
+
+<section class="cart-container">
+
+<div class="cart-left">
+
+<h2>
+
+Your Items
+
+</h2>
+
+<!-- ITEM 1 -->
+
+<div class="cart-item">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700"
+alt="Pizza">
+
+<div class="item-details">
+
+<h3>
+
+Cheese Burst Pizza
+
+</h3>
+
+<p>
+
+Extra Cheese • Medium Size
+
+</p>
+
+<span>
+
+₹299
+
+</span>
+
+</div>
+
+<div class="quantity">
+
+<button class="minus">
+
+-
+
+</button>
+
+<span>
+
+1
+
+</span>
+
+<button class="plus">
+
++
+
+</button>
+
+</div>
+
+<button class="remove">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+</div>
+
+<!-- ITEM 2 -->
+
+<div class="cart-item">
+
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=700"
+alt="Burger">
+
+<div class="item-details">
+
+<h3>
+
+Chicken Burger
+
+</h3>
+
+<p>
+
+Spicy • Double Patty
+
+</p>
+
+<span>
+
+₹229
+
+</span>
+
+</div>
+
+<div class="quantity">
+
+<button class="minus">
+
+-
+
+</button>
+
+<span>
+
+1
+
+</span>
+
+<button class="plus">
+
++
+
+</button>
+
+</div>
+
+<button class="remove">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+</div>
+
+<!-- ITEM 3 -->
+
+<div class="cart-item">
+
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700"
+alt="Coffee">
+
+<div class="item-details">
+
+<h3>
+
+Cold Coffee
+
+</h3>
+
+<p>
+
+Chocolate Flavor
+
+</p>
+
+<span>
+
+₹159
+
+</span>
+
+</div>
+
+<div class="quantity">
+
+<button class="minus">
+
+-
+
+</button>
+
+<span>
+
+1
+
+</span>
+
+<button class="plus">
+
++
+
+</button>
+
+</div>
+
+<button class="remove">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+</div>
+
+</div>
+
+<!-- ==========================
+ORDER SUMMARY
+========================== -->
+
+<div class="cart-right">
+
+<h2>
+
+Order Summary
+
+</h2>
+
+<div class="summary-row">
+
+<span>
+
+Items
+
+</span>
+
+<span id="items">
+
+3
+
+</span>
+
+</div>
+
+<div class="summary-row">
+
+<span>
+
+Subtotal
+
+</span>
+
+<span id="subtotal">
+
+₹687
+
+</span>
+
+</div>
+        <div class="summary-row">
+
+            <span>
+
+                Delivery Fee
+
+            </span>
+
+            <span id="delivery">
+
+                ₹49
+
+            </span>
+
+        </div>
+
+        <div class="summary-row">
+
+            <span>
+
+                GST (5%)
+
+            </span>
+
+            <span id="gst">
+
+                ₹34
+
+            </span>
+
+        </div>
+
+        <div class="summary-row discount">
+
+            <span>
+
+                Discount
+
+            </span>
+
+            <span id="discount">
+
+                -₹100
+
+            </span>
+
+        </div>
+
+        <hr>
+
+        <div class="summary-total">
+
+            <span>
+
+                Grand Total
+
+            </span>
+
+            <strong id="grandTotal">
+
+                ₹670
+
+            </strong>
+
+        </div>
+
+        <!-- ==========================
+                COUPON
+        =========================== -->
+
+        <div class="coupon-box">
+
+            <h3>
+
+                🎁 Apply Coupon
+
+            </h3>
+
+            <div class="coupon-input">
+
+                <input
+                    type="text"
+                    id="couponCode"
+                    placeholder="Enter Coupon Code">
+
+                <button id="applyCoupon">
+
+                    Apply
+
+                </button>
+
+            </div>
+
+            <small>
+
+                Try: <strong>WELCOME100</strong> or
+                <strong>FREEDELIVERY</strong>
+
+            </small>
+
+        </div>
+
+        <!-- ==========================
+              PAYMENT INFO
+        =========================== -->
+
+        <div class="payment-info">
+
+            <h3>
+
+                🔒 Secure Payments
+
+            </h3>
+
+            <div class="payment-icons">
+
+                <i class="fa-brands fa-cc-visa"></i>
+
+                <i class="fa-brands fa-cc-mastercard"></i>
+
+                <i class="fa-brands fa-google-pay"></i>
+
+                <i class="fa-brands fa-paypal"></i>
+
+            </div>
+
+            <p>
+
+                Your payment information is protected using
+                industry-standard encryption.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================
+              ACTION BUTTONS
+        =========================== -->
+
+        <div class="cart-actions">
+
+            <a href="restaurants.html" class="continue-btn">
+
+                ← Continue Shopping
+
+            </a>
+
+            <button id="checkoutBtn" class="checkout-btn">
+
+                Proceed to Checkout →
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+      FREE DELIVERY BANNER
+========================== -->
+
+<section class="delivery-banner">
+
+    <div class="delivery-card">
+
+        <i class="fa-solid fa-truck-fast"></i>
+
+        <h3>
+
+            Free Delivery Above ₹499
+
+        </h3>
+
+        <p>
+
+            Add more delicious food and enjoy free delivery!
+
+        </p>
+
+    </div>
+
+    <div class="delivery-card">
+
+        <i class="fa-solid fa-shield-heart"></i>
+
+        <h3>
+
+            Safe & Hygienic
+
+        </h3>
+
+        <p>
+
+            Prepared with fresh ingredients and delivered safely.
+
+        </p>
+
+    </div>
+
+    <div class="delivery-card">
+
+        <i class="fa-solid fa-clock"></i>
+
+        <h3>
+
+            Fast Delivery
+
+        </h3>
+
+        <p>
+
+            Average delivery time is only 25 minutes.
+
+        </p>
+
+    </div>
+
+</section>
+<!-- ==========================
+      YOU MAY ALSO LIKE
+========================== -->
+
+<section class="recommended">
+
+    <h2>You May Also Like 🍕</h2>
+
+    <div class="recommended-grid">
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900"
+                 alt="Pizza">
+
+            <h3>Margherita Pizza</h3>
+
+            <p>Classic Italian pizza with fresh mozzarella.</p>
+
+            <span>₹249</span>
+
+            <button class="add-btn">Add</button>
+
+        </div>
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=900"
+                 alt="Burger">
+
+            <h3>Chicken Burger</h3>
+
+            <p>Juicy grilled chicken with cheese.</p>
+
+            <span>₹229</span>
+
+            <button class="add-btn">Add</button>
+
+        </div>
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900"
+                 alt="Coffee">
+
+            <h3>Cold Coffee</h3>
+
+            <p>Rich chocolate cold coffee.</p>
+
+            <span>₹159</span>
+
+            <button class="add-btn">Add</button>
+
+        </div>
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900"
+                 alt="Pizza">
+
+            <h3>Veg Supreme Pizza</h3>
+
+            <p>Loaded with fresh vegetables & cheese.</p>
+
+            <span>₹349</span>
+
+            <button class="add-btn">Add</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+      WHY CHOOSE US
+========================== -->
+
+<section class="why-us">
+
+    <h2>Why Choose StreetFoodHub?</h2>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-burger"></i>
+
+            <h3>Fresh Food</h3>
+
+            <p>Prepared only after you place your order.</p>
+
+        </div>
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            <h3>Fast Delivery</h3>
+
+            <p>Delivered within 20–30 minutes.</p>
+
+        </div>
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-star"></i>
+
+            <h3>Top Rated</h3>
+
+            <p>Restaurants with excellent customer reviews.</p>
+
+        </div>
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-credit-card"></i>
+
+            <h3>Secure Payments</h3>
+
+            <p>100% safe and encrypted transactions.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+      DOWNLOAD APP
+========================== -->
+
+<section class="download-app">
+
+    <h2>📱 Download Our App</h2>
+
+    <p>Order your favorite street food anytime, anywhere.</p>
+
+    <div class="app-buttons">
+
+        <button class="playstore">
+            <i class="fa-brands fa-google-play"></i>
+            Google Play
+        </button>
+
+        <button class="appstore">
+            <i class="fa-brands fa-apple"></i>
+            App Store
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+      FOOTER
+========================== -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+
+            <h3>🍔 StreetFoodHub</h3>
+
+            <p>
+                Bringing delicious street food from the best local
+                restaurants directly to your doorstep.
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="restaurants.html">Restaurants</a></li>
+
+                <li><a href="wishlist.html">Wishlist</a></li>
+
+                <li><a href="account.html">Account</a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Contact</h3>
+
+            <p>📍 Bengaluru, Karnataka</p>
+
+            <p>📞 +91 9876543210</p>
+
+            <p>✉ support@streetfoodhub.com</p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © 2026 StreetFoodHub. All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<!-- ==========================
+      BACK TO TOP
+========================== -->
+
+<button id="backToTop">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<!-- ==========================
+      JAVASCRIPT
+========================== -->
+
+<script src="js/cart.js"></script>
+
+</body>
+</html>

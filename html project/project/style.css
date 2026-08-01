@@ -1,0 +1,763 @@
+/* ==========================================================
+   STREETFOODHUB
+   Premium Food Delivery UI
+========================================================== */
+
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#f7f8fc;
+    color:#222;
+}
+
+/* =====================================
+            HEADER
+===================================== */
+
+.header{
+
+    width:100%;
+    height:90px;
+
+    background:#ffffff;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 70px;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    z-index:999;
+
+    box-shadow:0 5px 25px rgba(0,0,0,.08);
+
+}
+
+/* =====================================
+              LOGO
+===================================== */
+
+.logo{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    color:#ff5722;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.logo:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* =====================================
+            SEARCH AREA
+===================================== */
+
+.search-area{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+/* Location */
+
+.location{
+
+    background:#fff;
+
+    border-radius:50px;
+
+    padding:12px 18px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.location i{
+
+    color:#ff5722;
+
+    font-size:18px;
+}
+
+.location select{
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+    font-size:15px;
+
+    cursor:pointer;
+}
+
+/* Search */
+
+.search-box{
+
+    display:flex;
+
+    align-items:center;
+
+    background:#fff;
+
+    overflow:hidden;
+
+    border-radius:50px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.search-box input{
+
+    width:340px;
+
+    border:none;
+
+    outline:none;
+
+    padding:16px 20px;
+
+    font-size:15px;
+}
+
+.search-box button{
+
+    width:60px;
+
+    height:55px;
+
+    border:none;
+
+    background:#ff5722;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+}
+
+.search-box button:hover{
+
+    background:#ff784e;
+
+}
+
+/* =====================================
+            NAVIGATION
+===================================== */
+
+nav{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:#333;
+
+    font-weight:500;
+
+    transition:.3s;
+}
+
+nav a:hover{
+
+    color:#ff5722;
+
+}
+
+/* =====================================
+            BUTTONS
+===================================== */
+
+.login-btn{
+
+    padding:12px 28px;
+
+    border-radius:30px;
+
+    border:2px solid #ff5722;
+
+    background:white;
+
+    color:#ff5722;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    font-weight:600;
+}
+
+.login-btn:hover{
+
+    background:#ff5722;
+
+    color:white;
+
+    transform:translateY(-2px);
+}
+
+.signup-btn{
+
+    padding:12px 28px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#ff5722;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.4s;
+}
+
+.signup-btn:hover{
+
+    background:#ff784e;
+
+    transform:translateY(-2px);
+}
+
+/* =====================================
+            HERO SECTION
+===================================== */
+
+.hero{
+
+    margin-top:90px;
+
+    width:100%;
+
+    height:90vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+}
+
+.hero-content{
+
+    max-width:800px;
+
+    animation:fadeUp 1.2s ease;
+}
+
+.hero-content h1{
+
+    font-size:60px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+    line-height:75px;
+}
+
+.hero-content p{
+
+    font-size:22px;
+
+    margin-bottom:35px;
+
+    opacity:.95;
+}
+
+.hero-btn{
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff5722;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+.hero-btn:hover{
+
+    transform:translateY(-6px);
+
+    background:#ff784e;
+
+    box-shadow:0 18px 40px rgba(255,87,34,.35);
+}
+
+/* =====================================
+            ANIMATION
+===================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+
+}
+/* ==========================================================
+   PART 2B
+   Categories & Restaurant Cards
+==========================================================*/
+
+/* ==========================
+      SECTION TITLES
+========================== */
+
+.categories,
+.restaurants{
+    padding:80px 8%;
+}
+
+.categories h2,
+.restaurants h2{
+    font-size:36px;
+    font-weight:700;
+    color:#222;
+    text-align:center;
+    margin-bottom:45px;
+}
+
+/* ==========================
+     CATEGORY CONTAINER
+========================== */
+
+.category-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+
+    gap:25px;
+
+}
+
+/* ==========================
+      CATEGORY CARD
+========================== */
+
+.category-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:30px 15px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.category-card:hover{
+
+    transform:translateY(-10px);
+
+    background:#ff5722;
+
+    color:#fff;
+
+    box-shadow:0 20px 35px rgba(255,87,34,.35);
+
+}
+
+.category-card{
+
+    font-size:45px;
+
+}
+
+.category-card h3{
+
+    margin-top:15px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+/* ==========================
+     RESTAURANT GRID
+========================== */
+
+.restaurant-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+
+}
+
+/* ==========================
+    RESTAURANT CARD
+========================== */
+
+.restaurant-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.restaurant-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+/* ==========================
+     IMAGE
+========================== */
+
+.restaurant-card img{
+
+    width:100%;
+
+    height:230px;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+.restaurant-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================
+      INFO
+========================== */
+
+.restaurant-info{
+
+    padding:22px;
+
+}
+
+/* ==========================
+      TOP
+========================== */
+
+.top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:10px;
+
+}
+
+.top h3{
+
+    font-size:24px;
+
+    color:#222;
+
+}
+
+/* ==========================
+       RATING
+========================== */
+
+.rating{
+
+    background:#16a34a;
+
+    color:#fff;
+
+    padding:6px 12px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/* ==========================
+       DESCRIPTION
+========================== */
+
+.restaurant-info p{
+
+    color:#666;
+
+    margin:12px 0;
+
+    font-size:15px;
+
+}
+
+/* ==========================
+        BOTTOM
+========================== */
+
+.bottom{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin:20px 0;
+
+    color:#444;
+
+    font-size:15px;
+
+    font-weight:500;
+
+}
+
+/* ==========================
+      ORDER BUTTON
+========================== */
+
+.restaurant-info button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ff5722;
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+.restaurant-info button:hover{
+
+    background:#ff784e;
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================
+      OFFER BADGE
+========================== */
+
+.offer{
+
+    position:absolute;
+
+    top:15px;
+
+    left:15px;
+
+    background:#ff1744;
+
+    color:#fff;
+
+    padding:6px 12px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+/* ==========================
+      HEART BUTTON
+========================== */
+
+.favorite{
+
+    position:absolute;
+
+    top:15px;
+
+    right:15px;
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.favorite:hover{
+
+    background:#ff1744;
+
+    color:#fff;
+
+    transform:scale(1.1);
+
+}
+
+/* ==========================
+      CARD EFFECT
+========================== */
+
+.restaurant-card{
+
+    position:relative;
+
+}
+
+.restaurant-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(to top,
+    rgba(0,0,0,.15),
+    transparent);
+
+    opacity:0;
+
+    transition:.4s;
+
+}
+
+.restaurant-card:hover::before{
+
+    opacity:1;
+
+}

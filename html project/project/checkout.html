@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StreetFoodHub | Checkout</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+<link rel="stylesheet"
+href="css/checkout.css">
+
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================
+        HEADER
+========================== -->
+
+
+<header class="header">
+
+
+<div class="logo">
+
+🍔 StreetFoodHub
+
+</div>
+
+
+<nav>
+
+<a href="index.html">
+Home
+</a>
+
+
+<a href="restaurants.html">
+Restaurants
+</a>
+
+
+<a href="cart.html">
+Cart
+</a>
+
+
+<a href="account.html">
+Account
+</a>
+
+
+</nav>
+
+
+</header>
+
+
+
+
+<!-- ==========================
+        CHECKOUT BANNER
+========================== -->
+
+
+<section class="checkout-banner">
+
+
+<h1>
+
+Complete Your Order 🛒
+
+</h1>
+
+
+<p>
+
+Fresh food delivered at your doorstep
+
+</p>
+
+
+</section>
+
+
+
+
+
+<!-- ==========================
+        CHECKOUT CONTAINER
+========================== -->
+
+
+<section class="checkout-container">
+
+
+
+<!-- LEFT SECTION -->
+
+
+<div class="checkout-left">
+
+
+
+<!-- ADDRESS SECTION -->
+
+
+<div class="checkout-card">
+
+
+<h2>
+
+<i class="fa-solid fa-location-dot"></i>
+
+Delivery Address
+
+</h2>
+
+
+
+<div class="address-box active">
+
+
+<input type="radio"
+name="address"
+checked>
+
+
+<div>
+
+
+<h3>
+
+Home
+
+</h3>
+
+
+<p>
+
+123 Main Street,
+
+Bengaluru,
+
+Karnataka - 560001
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="address-box">
+
+
+<input type="radio"
+name="address">
+
+
+<div>
+
+
+<h3>
+
+Office
+
+</h3>
+
+
+<p>
+
+Tech Park Road,
+
+Bengaluru,
+
+Karnataka
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+<button class="add-address">
+
+
++ Add New Address
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+<!-- DELIVERY TIME -->
+
+
+<div class="checkout-card">
+
+
+<h2>
+
+<i class="fa-solid fa-clock"></i>
+
+Delivery Time
+
+</h2>
+
+
+
+<div class="time-options">
+
+
+<label>
+
+
+<input type="radio"
+name="time"
+checked>
+
+
+<span>
+
+🚀 ASAP (25-30 min)
+
+</span>
+
+
+</label>
+
+
+
+<label>
+
+
+<input type="radio"
+name="time">
+
+
+<span>
+
+Schedule Later
+
+</span>
+
+
+</label>
+
+
+</div>
+
+
+
+</div>
+<!-- ==========================
+        PAYMENT SECTION
+========================== -->
+
+
+<div class="checkout-card">
+
+
+<h2>
+
+<i class="fa-solid fa-credit-card"></i>
+
+Payment Method
+
+</h2>
+
+
+
+<div class="payment-options">
+
+
+
+<label class="payment-box">
+
+
+<input type="radio"
+name="payment"
+checked>
+
+
+<div>
+
+<i class="fa-solid fa-money-bill-wave"></i>
+
+
+<h3>
+
+Cash on Delivery
+
+</h3>
+
+
+<p>
+
+Pay after receiving your order
+
+</p>
+
+
+</div>
+
+
+</label>
+
+
+
+
+
+<label class="payment-box">
+
+
+<input type="radio"
+name="payment">
+
+
+<div>
+
+<i class="fa-solid fa-mobile-screen-button"></i>
+
+
+<h3>
+
+UPI Payment
+
+</h3>
+
+
+<p>
+
+Google Pay, PhonePe, Paytm
+
+</p>
+
+
+</div>
+
+
+</label>
+
+
+
+
+
+
+<label class="payment-box">
+
+
+<input type="radio"
+name="payment">
+
+
+<div>
+
+<i class="fa-solid fa-credit-card"></i>
+
+
+<h3>
+
+Card Payment
+
+</h3>
+
+
+<p>
+
+Credit / Debit Card
+
+</p>
+
+
+</div>
+
+
+</label>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<!-- ==========================
+        CONTACT DETAILS
+========================== -->
+
+
+<div class="checkout-card">
+
+
+<h2>
+
+<i class="fa-solid fa-user"></i>
+
+Contact Details
+
+</h2>
+
+
+
+<div class="input-group">
+
+
+<input type="text"
+id="customerName"
+placeholder="Full Name">
+
+
+<input type="tel"
+id="mobileNumber"
+placeholder="Mobile Number">
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+<!-- ==========================
+        RIGHT SECTION
+========================== -->
+
+
+<div class="checkout-right">
+
+
+
+<div class="order-summary">
+
+
+
+<h2>
+
+Order Summary
+
+</h2>
+
+
+
+
+<div class="order-item">
+
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500">
+
+
+<div>
+
+<h3>
+
+Cheese Burst Pizza
+
+</h3>
+
+<p>
+
+Qty: 1
+
+</p>
+
+
+</div>
+
+
+<span>
+
+₹299
+
+</span>
+
+
+
+</div>
+
+
+
+
+
+
+<div class="order-item">
+
+
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500">
+
+
+<div>
+
+<h3>
+
+Chicken Burger
+
+</h3>
+
+
+<p>
+
+Qty: 1
+
+</p>
+
+
+</div>
+
+
+
+<span>
+
+₹229
+
+</span>
+
+
+
+</div>
+
+
+
+
+
+
+
+<hr>
+
+
+
+
+
+<div class="bill-row">
+
+
+<span>
+
+Subtotal
+
+</span>
+
+
+<strong>
+
+₹528
+
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="bill-row">
+
+
+<span>
+
+Delivery Fee
+
+</span>
+
+
+<strong>
+
+₹49
+
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="bill-row">
+
+
+<span>
+
+GST
+
+</span>
+
+
+<strong>
+
+₹26
+
+</strong>
+
+
+</div>
+
+
+
+
+
+
+<div class="bill-total">
+
+
+<span>
+
+Total Amount
+
+</span>
+
+
+<strong id="checkoutTotal">
+
+₹603
+
+</strong>
+
+
+</div>
+
+
+
+
+
+<button id="placeOrder"
+class="place-order">
+
+
+<i class="fa-solid fa-lock"></i>
+
+Place Order
+
+
+</button>
+
+
+
+
+<p class="secure-text">
+
+
+🔒 Safe & Secure Payment Guaranteed
+
+
+</p>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+<!-- ==========================
+        ORDER SUCCESS POPUP
+========================== -->
+
+
+<div class="success-popup" id="successPopup">
+
+
+    <div class="success-box">
+
+
+        <i class="fa-solid fa-circle-check"></i>
+
+
+        <h2>
+
+            Order Confirmed! 🎉
+
+        </h2>
+
+
+        <p>
+
+            Your delicious food is being prepared.
+
+        </p>
+
+
+        <div class="order-details">
+
+
+            <span>
+
+                Order ID
+
+            </span>
+
+
+            <strong>
+
+                #SFH10245
+
+            </strong>
+
+
+        </div>
+
+
+
+        <div class="order-details">
+
+
+            <span>
+
+                Delivery Time
+
+            </span>
+
+
+            <strong>
+
+                25-30 Minutes
+
+            </strong>
+
+
+        </div>
+
+
+
+        <button id="continueBtn">
+
+            Continue Shopping
+
+        </button>
+
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- ==========================
+        CUSTOMER TRUST SECTION
+========================== -->
+
+
+<section class="trust-section">
+
+
+<h2>
+
+Why Customers Love Us ❤️
+
+</h2>
+
+
+
+<div class="trust-container">
+
+
+
+<div class="trust-card">
+
+
+<i class="fa-solid fa-star"></i>
+
+
+<h3>
+
+4.8/5 Rating
+
+</h3>
+
+
+<p>
+
+Loved by thousands of food lovers.
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="trust-card">
+
+
+<i class="fa-solid fa-shield-halved"></i>
+
+
+<h3>
+
+100% Safe
+
+</h3>
+
+
+<p>
+
+Secure payments and hygienic food.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="trust-card">
+
+
+<i class="fa-solid fa-truck-fast"></i>
+
+
+<h3>
+
+Fast Delivery
+
+</h3>
+
+
+<p>
+
+Quick doorstep delivery service.
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="trust-card">
+
+
+<i class="fa-solid fa-headset"></i>
+
+
+<h3>
+
+24/7 Support
+
+</h3>
+
+
+<p>
+
+Always available to help you.
+
+</p>
+
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- ==========================
+        DOWNLOAD APP
+========================== -->
+
+
+<section class="download-section">
+
+
+<h2>
+
+Download StreetFoodHub App 📱
+
+</h2>
+
+
+
+<p>
+
+Order your favourite street food anytime, anywhere.
+
+</p>
+
+
+
+<div class="download-buttons">
+
+
+<button>
+
+
+<i class="fa-brands fa-google-play"></i>
+
+Google Play
+
+
+</button>
+
+
+
+
+<button>
+
+
+<i class="fa-brands fa-apple"></i>
+
+App Store
+
+
+</button>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<!-- ==========================
+        FOOTER
+========================== -->
+
+
+<footer class="footer">
+
+
+
+<div class="footer-content">
+
+
+
+<div>
+
+
+<h3>
+
+🍔 StreetFoodHub
+
+</h3>
+
+
+<p>
+
+Connecting you with the best street food restaurants.
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div>
+
+
+<h3>
+
+Explore
+
+</h3>
+
+
+<a href="index.html">
+
+Home
+
+</a>
+
+
+<a href="restaurants.html">
+
+Restaurants
+
+</a>
+
+
+<a href="cart.html">
+
+Cart
+
+</a>
+
+
+</div>
+
+
+
+
+
+
+
+<div>
+
+
+<h3>
+
+Contact
+
+</h3>
+
+
+<p>
+
+📍 Bengaluru, India
+
+</p>
+
+
+<p>
+
+📞 +91 9876543210
+
+</p>
+
+
+<p>
+
+✉ support@streetfoodhub.com
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div>
+
+
+<h3>
+
+Follow Us
+
+</h3>
+
+
+
+<div class="social">
+
+
+<a href="#">
+
+<i class="fa-brands fa-instagram"></i>
+
+</a>
+
+
+
+<a href="#">
+
+<i class="fa-brands fa-facebook"></i>
+
+</a>
+
+
+
+<a href="#">
+
+<i class="fa-brands fa-linkedin"></i>
+
+</a>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+<div class="copyright">
+
+
+© 2026 StreetFoodHub. All Rights Reserved.
+
+
+</div>
+
+
+
+</footer>
+
+
+
+
+
+
+<!-- ==========================
+        BACK TO TOP
+========================== -->
+
+
+<button id="backTop">
+
+
+<i class="fa-solid fa-arrow-up"></i>
+
+
+</button>
+
+
+
+
+
+
+<!-- ==========================
+        JAVASCRIPT
+========================== -->
+
+
+<script src="js/checkout.js"></script>
+
+
+
+</body>
+
+</html>

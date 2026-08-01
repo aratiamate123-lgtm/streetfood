@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+StreetFoodHub | Admin Dashboard
+</title>
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+<link rel="stylesheet"
+href="css/admin-dashboard.css">
+
+
+</head>
+
+
+<body>
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+
+<h2>
+🍔 StreetFoodHub
+</h2>
+
+
+<ul>
+
+<li>
+<i class="fa-solid fa-chart-line"></i>
+Dashboard
+</li>
+
+
+<li>
+<i class="fa-solid fa-utensils"></i>
+Food Menu
+</li>
+
+
+<li>
+<i class="fa-solid fa-box"></i>
+Orders
+</li>
+
+
+<li>
+<i class="fa-solid fa-users"></i>
+Customers
+</li>
+
+
+<li>
+<i class="fa-solid fa-money-bill"></i>
+Revenue
+</li>
+
+
+<li id="adminLogout">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</li>
+
+
+</ul>
+
+
+</aside>
+
+
+
+
+
+<!-- MAIN CONTENT -->
+
+<main class="admin-container">
+
+
+
+<header class="admin-header">
+
+
+<h1>
+Restaurant Dashboard
+</h1>
+
+
+<div class="admin-profile">
+
+
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+
+
+<div>
+
+<h3>
+Restaurant Owner
+</h3>
+
+<p>
+Admin
+</p>
+
+</div>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+<!-- STATISTICS -->
+
+<section class="stats">
+
+
+<div class="stat-card">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<h2 id="totalOrders">
+0
+</h2>
+
+<p>
+Total Orders
+</p>
+
+</div>
+
+
+
+
+<div class="stat-card">
+
+<i class="fa-solid fa-indian-rupee-sign"></i>
+
+<h2 id="totalRevenue">
+₹0
+</h2>
+
+<p>
+Revenue
+</p>
+
+</div>
+
+
+
+
+<div class="stat-card">
+
+<i class="fa-solid fa-star"></i>
+
+<h2>
+4.8
+</h2>
+
+<p>
+Rating
+</p>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ADD FOOD -->
+
+<section class="admin-section">
+
+
+<h2>
+Add Food Item 🍔
+</h2>
+
+
+<div class="food-form">
+
+
+<input 
+id="foodName"
+placeholder="Food Name">
+
+
+
+<input 
+id="foodPrice"
+placeholder="Price">
+
+
+
+<input 
+id="foodImage"
+placeholder="Image URL">
+
+
+
+<button id="addFood">
+
+Add Food
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- FOOD LIST -->
+
+
+<section class="admin-section">
+
+
+<h2>
+Food Menu
+</h2>
+
+
+<div id="foodList"
+class="food-list">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ORDER MANAGEMENT -->
+
+
+<section class="admin-section">
+
+
+<h2>
+Customer Orders
+</h2>
+
+
+<div id="orderManagement">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ANALYTICS -->
+
+<section class="admin-section">
+
+
+<h2>
+Sales Analytics 📊
+</h2>
+
+
+<div class="chart-box">
+
+
+<div class="bar"
+style="height:80%">
+</div>
+
+
+<div class="bar"
+style="height:50%">
+</div>
+
+
+<div class="bar"
+style="height:90%">
+</div>
+
+
+<div class="bar"
+style="height:65%">
+</div>
+
+
+<div class="bar"
+style="height:40%">
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<script src="js/admin-dashboard.js"></script>
+
+
+</body>
+
+
+</html>

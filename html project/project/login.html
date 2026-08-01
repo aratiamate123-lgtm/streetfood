@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StreetFoodHub | Login</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/login.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Left Side -->
+
+        <div class="left">
+
+            <div class="overlay">
+
+                <h1>🍔 StreetFoodHub</h1>
+
+                <h2>Welcome Back!</h2>
+
+                <p>
+
+                    Order delicious food from the best restaurants near you.
+
+                    Fast Delivery • Fresh Food • Amazing Offers
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="right">
+
+            <div class="login-box">
+
+                <h2>Login</h2>
+
+                <p>Please login to continue</p>
+
+                <form>
+
+                    <!-- Email -->
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input type="email"
+                            placeholder="Enter your email"
+                            required>
+
+                    </div>
+
+                    <!-- Password -->
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required>
+
+                        <i class="fa-solid fa-eye toggle-password"
+                            onclick="togglePassword()"></i>
+
+                    </div>
+
+                    <!-- Options -->
+
+                    <div class="options">
+
+                        <label>
+
+                            <input type="checkbox">
+
+                            Remember Me
+
+                        </label>
+
+                        <a href="#">
+
+                            Forgot Password?
+
+                        </a>
+
+                    </div>
+
+                    <!-- Login -->
+
+                    <button type="submit" class="login-btn">
+
+                        Login
+
+                    </button>
+
+                </form>
+
+                <div class="divider">
+
+                    OR
+
+                </div>
+
+                <!-- Google -->
+
+                <button class="google-btn">
+
+                    <i class="fa-brands fa-google"></i>
+
+                    Continue with Google
+
+                </button>
+
+                <!-- Facebook -->
+
+                <button class="facebook-btn">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                    Continue with Facebook
+
+                </button>
+
+                <p class="signup-text">
+
+                    Don't have an account?
+
+                    <a href="signup.html">
+
+                        Sign Up
+
+                    </a>
+
+                </p>
+
+                <p class="back-home">
+
+                    <a href="index.html">
+
+                        ← Back to Home
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/login.js"></script>
+
+</body>
+
+</html>
